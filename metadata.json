@@ -1,0 +1,7 @@
+{
+  "name": "DDB Super Admin",
+  "description": "Super Admin Command Center for Dooars Daily Basket grocery & essentials platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
